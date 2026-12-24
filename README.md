@@ -2,7 +2,7 @@
 
 My personal website: who I am, my story, awards, skills, projects and resume.
 
-**Live site:** https://delicate-selkie-26f065.netlify.app
+**Live site:** https://akshat-jaiswal.netlify.app
 
 ![The first screen of the website](og.jpg)
 
